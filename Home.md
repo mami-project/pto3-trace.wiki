@@ -10,13 +10,13 @@ Welcome to the pto3-trace wiki!
 | `TCP::AckNumber`            | `tcp.ack.modified`       |
 | `TCP::UrgentPtr`            | `tcp.urg.modified`       |
 | `TCP::Flags`                | `tcp.flags.modified` and/or `ecn.tcp_modified` |
-| `TCP::O::MSS`               | `tcp.mss.modified        |
-| `TCP::O::WSOPT-WindowScale` | `tcp.wsopt.modified      |
-| `TCP::O::TSOPT-TimeStampOption`| `tcp.tsopt.modified      |
+| `TCP::O::MSS`               | `tcp.mss.modified`       |
+| `TCP::O::WSOPT-WindowScale` | `tcp.wsopt.modified`     |
+| `TCP::O::TSOPT-TimeStampOption`| `tcp.tsopt.modified`     |
 
 ### Conditions still to be mapped
 
--    21264366 TCP::O::SACKPermitted
+-     21264366 TCP::O::SACKPermitted
 -     5460040 IP::Length
 -     1960762 TCP::Offset
 -      489556 IP::ID
